@@ -7,9 +7,9 @@ The user enters the app and is immediately able to start conversing with the cha
 # Technical
 ## Views
 - Home page
-    - [[https://github.com/aliang6/Mirage/blob/master/wiki-img/HomeScreen.jpg|alt=home-screen]]
+    - [[https://github.com/aliang6/Mirage/blob/master/wiki-img/HomeScreen.png|alt=home-screen]]
 - Conversation page
-    - [[https://github.com/aliang6/Mirage/blob/master/wiki-img/ChatScreen.jpg|alt=chat-screen]]
+    - [[https://github.com/aliang6/Mirage/blob/master/wiki-img/ChatScreen.png|alt=chat-screen]]
 
 ## Features
 - Talking to a chatbot
