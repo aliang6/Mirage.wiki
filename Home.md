@@ -1,17 +1,19 @@
 # Mirage
-Train a conversational chatbot
+Talk with a conversational chatbot
 
 ## Experience
-The user enters the app and is immediately able to start conversing with the chatbot. The responses that they give will help to train the chatbot overall.
+The user enters the app and is immediately able to start conversing with the chatbot.
 
 # Technical
 ## Views
 - Home page
+    - [[https://github.com/aliang6/Mirage/blob/master/wiki-img/HomeScreen.jpg|alt=home-screen]]
 - Conversation page
+    - [[https://github.com/aliang6/Mirage/blob/master/wiki-img/ChatScreen.jpg|alt=chat-screen]]
 
 ## Features
 - Talking to a chatbot
-- Training the chatbot
+- (Future) Specialized chatbots
 
 ## Languages
 #### Front-End
@@ -19,12 +21,13 @@ The user enters the app and is immediately able to start conversing with the cha
 * CSS
 * JavaScript
 * React Native
+* React Navigator
 #### Back-End
 * Node.js
 * Express.js
 * MongoDB
 * Mongoose
-* Superscript
+* Cleverbot.io
 
 ## Planning
 - Week One
@@ -33,8 +36,9 @@ The user enters the app and is immediately able to start conversing with the cha
     - Setup the views
     - Setup front end to back end communication
   - Thursday August 9, 2018
-    - MongoDB and Superscript setup
+    - MongoDB setup
+    - Implement Chatbot
   - Friday August 10, 2018
-    - Front end design and refining
+    - Front end design
   - Saturday August 11, 2018
     - Demo
